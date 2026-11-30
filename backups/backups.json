@@ -1,5 +1,12 @@
 [
   {
+    "filename": "snapshot_2026-11-30T08-05-01-871Z.json",
+    "path": "backups/snapshot_2026-11-30T08-05-01-871Z.json",
+    "timestamp": "2026-11-30T08:05:01.871Z",
+    "playersCount": 12,
+    "fixturesCount": 132
+  },
+  {
     "filename": "snapshot_2026-11-25T12-25-50-866Z.json",
     "path": "backups/snapshot_2026-11-25T12-25-50-866Z.json",
     "timestamp": "2026-11-25T12:25:50.866Z",
@@ -24,13 +31,6 @@
     "filename": "snapshot_2026-11-16T09-14-05-270Z.json",
     "path": "backups/snapshot_2026-11-16T09-14-05-270Z.json",
     "timestamp": "2026-11-16T09:14:05.270Z",
-    "playersCount": 12,
-    "fixturesCount": 132
-  },
-  {
-    "filename": "snapshot_2026-11-11T09-36-17-090Z.json",
-    "path": "backups/snapshot_2026-11-11T09-36-17-090Z.json",
-    "timestamp": "2026-11-11T09:36:17.090Z",
     "playersCount": 12,
     "fixturesCount": 132
   }
